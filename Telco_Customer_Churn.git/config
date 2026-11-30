@@ -1,0 +1,11 @@
+[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = true
+	ignorecase = true
+	precomposeunicode = true
+[remote "origin"]
+	url = https://github.com/sirimallesrinivas96-max/Telco_Customer_Churn.git
+	tagOpt = --no-tags
+	fetch = +refs/*:refs/*
+	mirror = true
